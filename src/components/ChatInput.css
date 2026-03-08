@@ -1,0 +1,29 @@
+.chat-input-container {
+  display: flex;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+.chat-input {
+  flex-grow: 1;
+  padding: 12px 10px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+.chat-input:focus {
+  outline: none;
+  border-color: #195b30;
+  box-shadow: 0 0 8px rgba(25, 135, 84, 0.3);
+}
+.send-button {
+  background-color: rgb(25, 135, 84);
+  color: #ffff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 10px;
+  margin-left: 10px;
+}
+.send-button:active {
+  box-shadow: 0 0 8px rgba(37, 119, 79, 0.6);
+}

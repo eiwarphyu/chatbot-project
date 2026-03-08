@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.app-container {
+  max-width: 600px;
+  /* height: 100vh; */
+  margin: 0 auto;
+  margin-top: 20px;
+  display: grid;
+}
+.app-container-bottom .chat-input-container{
+  margin-bottom: 52px;
+}
+.app-container-bottom {
+  grid-template-rows: 1fr auto;
+  height: calc(100vh - 28px);
+}
+
+.app-container-top {
+  grid-template-rows: auto 1fr;
+  height: calc(100vh - 80px);
+}
+.position-switcher-container {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  z-index: 999999;
+}
+.position-switcher {
+  color: rgb(25, 135, 84);
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 17px;
+}
